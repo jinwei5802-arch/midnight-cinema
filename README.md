@@ -4,14 +4,14 @@
 
 ## 下载
 
-下表是 v1.1.2 的四端安装包。可用 [SHA256SUMS.txt](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.2/SHA256SUMS.txt) 校验文件，也可在 [GitHub Releases](https://github.com/jinwei5802-arch/midnight-cinema/releases/latest) 查看发行说明。首次安装可接着看[详细使用说明](#详细使用说明)。
+下表是 v1.1.3 的四端安装包。可用 [SHA256SUMS.txt](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.3/SHA256SUMS.txt) 校验文件，也可在 [GitHub Releases](https://github.com/jinwei5802-arch/midnight-cinema/releases/latest) 查看发行说明。首次安装可接着看[详细使用说明](#详细使用说明)。
 
 | 版本 | 直接下载 | 使用方式 |
 | --- | --- | --- |
-| Windows x64 | [下载 ZIP](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.2/midnight-cinema-1.1.2-windows-x64.zip) | 解压后运行 `Xiaoxin.Media.exe`，需要 Microsoft Edge WebView2 Runtime。 |
-| NAS x64 | [下载 Docker Compose 包](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.2/midnight-cinema-1.1.2-nas-x64.tar.gz) | 用包内的 Docker Compose 启动，在浏览器打开自己的 NAS 影院地址。 |
-| Android | [下载 APK](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.2/midnight-cinema-1.1.2-android.apk) | 支持 Android 8.0 及以上。首次打开可直接注册或登录小歆账号，或直接连接已部署的影院地址。 |
-| Linux x64 服务器 | [下载服务端压缩包](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.2/midnight-cinema-1.1.2-linux-x64.tar.gz) | 解压后运行 `./start.sh`，默认在本机 18080 端口提供服务。 |
+| Windows x64 | [下载 ZIP](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.3/midnight-cinema-1.1.3-windows-x64.zip) | 解压后运行 `Xiaoxin.Media.exe`，需要 Microsoft Edge WebView2 Runtime。 |
+| NAS x64 | [下载 Docker Compose 包](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.3/midnight-cinema-1.1.3-nas-x64.tar.gz) | 用包内的 Docker Compose 启动，在浏览器打开自己的 NAS 影院地址。 |
+| Android | [下载 APK](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.3/midnight-cinema-1.1.3-android.apk) | 支持 Android 8.0 及以上。首次打开可直接注册或登录小歆账号，或直接连接已部署的影院地址。 |
+| Linux x64 服务器 | [下载服务端压缩包](https://github.com/jinwei5802-arch/midnight-cinema/releases/download/v1.1.3/midnight-cinema-1.1.3-linux-x64.tar.gz) | 解压后运行 `./start.sh`，默认在本机 18080 端口提供服务。 |
 
 Windows 遇到片源编码不受 WebView2 支持时，可以从 [mpv 官方发布页](https://github.com/mpv-player/mpv/releases/tag/v0.42.0) 下载 Windows x64 LGPL 版 libmpv，把 `libmpv-2.dll` 放在程序旁边。
 
@@ -44,8 +44,8 @@ Android 上显示的影片、收藏、片单和进度来自当前连接的影院
 1. 在支持 Docker Compose 的 x86-64 NAS 上解压安装包，进入包含 `compose.yaml` 的目录。
 
    ```sh
-   tar -xzf midnight-cinema-1.1.2-nas-x64.tar.gz
-   cd midnight-cinema-1.1.2-nas-x64
+   tar -xzf midnight-cinema-1.1.3-nas-x64.tar.gz
+   cd midnight-cinema-1.1.3-nas-x64
    ```
 
 2. 如果要用现有媒体目录，并让局域网内的电脑或手机连接，在同目录创建 `.env`。把示例路径和 IP 改成这台 NAS 的实际值。
@@ -72,8 +72,8 @@ Android 上显示的影片、收藏、片单和进度来自当前连接的影院
 1. 在 Ubuntu 24.04 x86-64 上，用普通用户解压并启动。
 
    ```sh
-   tar -xzf midnight-cinema-1.1.2-linux-x64.tar.gz
-   cd midnight-cinema-1.1.2-linux-x64
+   tar -xzf midnight-cinema-1.1.3-linux-x64.tar.gz
+   cd midnight-cinema-1.1.3-linux-x64
    ./start.sh
    ```
 
