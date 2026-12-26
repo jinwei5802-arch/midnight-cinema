@@ -15,6 +15,17 @@
 
 Windows 遇到片源编码不受 WebView2 支持时，可以从 [mpv 官方发布页](https://github.com/mpv-player/mpv/releases/tag/v0.42.0) 下载 Windows x64 LGPL 版 libmpv，把 `libmpv-2.dll` 放在程序旁边。
 
+### QQ 交流群
+
+[点击加入午夜私映交流群](https://qm.qq.com/q/l7Ij3MPxU4)（群号 **837264769**）。安装、登录或播放遇到问题，可以在群里 @群主，注明使用平台、软件版本，并附上报错截图。
+
+<details>
+<summary>用手机 QQ 扫码加群</summary>
+
+<img src="docs/qq-group-837264769.png" alt="午夜私映交流群的入群二维码，群号 837264769" width="240">
+
+</details>
+
 ## 标准版与会员
 
 标准版支持扫描本地或已挂载的媒体目录，读取随片保存的 NFO、封面和字幕，按片名、编号和演员查找影片，编辑资料，管理收藏和片单，以及记录播放进度。
